@@ -154,7 +154,3 @@ If you prefer running services separately (e.g., for local development with hot-
 
 ---
 
-## Team Members
-- **Arjav Jain**
-- **Kushagra Pandey**
-- **Prince Singh**
